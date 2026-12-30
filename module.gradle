@@ -5,5 +5,5 @@ ext {
     moduleAuthor = "Perfare"
     moduleDescription = "Il2CppDumper Zygisk version."
     moduleVersion = "v1.2.0"
-    moduleVersionCode = 1
+    moduleVersionCode = 1000
 }
